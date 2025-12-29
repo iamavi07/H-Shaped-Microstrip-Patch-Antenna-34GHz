@@ -5,7 +5,7 @@ This repository presents the design and full-wave electromagnetic simulation of 
 
 The design is carried out using a combination of **classical analytical models** and **ANSYS HFSS full-wave simulations**. Slot-loading is employed to modify the surface current distribution of a conventional rectangular microstrip patch, resulting in **enhanced impedance bandwidth** while maintaining a compact physical footprint.
 
-This work was developed as part of an **M.Tech term project in Communication Engineering and Networks** and focuses on accurate electromagnetic modeling, solver configuration, and result interpretation rather than fabrication.
+This work was developed as part of an **M.Tech term project in Communication Engineering and Networks(NITK)** and focuses on accurate electromagnetic modeling, solver configuration, and result interpretation rather than fabrication.
 
 ---
 
@@ -84,19 +84,48 @@ Slot-loaded patch geometries offer an effective and fabrication-friendly approac
 
 ## Repository Structure
 
-H-Shaped-Microstrip-Patch-Antenna-34GHz/
-│
-├── README.md
-├── docs/ # Design notes and methodology
-├── hfss/ # HFSS project file (.aedt)
-├── figures/ # Exported plots and geometry images
-├── data/ # Exported CSV data (S11, gain, VSWR)
-├── report/ # Project report (PDF)
-├── references/ # Reference papers and datasheets
-└── LICENSE
+This repository is organized to clearly separate the **electromagnetic design logic**, **simulation artifacts**, **visual results**, and **formal documentation**, ensuring reproducibility and technical clarity.
 
 
-> Note: HFSS auto-generated solver files (`.aedtresults`, mesh databases, and solution folders) are intentionally excluded, as they are regenerated automatically by the solver.
+---
+
+### Folder Description
+
+### `docs/`
+Contains concise technical documentation derived from the project report, rewritten for clarity and reproducibility.  
+These files describe the design rationale, analytical calculations, HFSS modeling approach, optimization strategy, and interpretation of results.
+
+---
+
+### `figures/`
+Includes exported figures generated from ANSYS HFSS simulations:
+- Antenna geometry and modeling setup
+- S-parameter and VSWR plots
+- Smith chart
+- Gain performance plots  
+
+All figures correspond directly to those referenced in the project report.
+
+---
+
+### `hfss/`
+Contains the **final converged ANSYS HFSS project file (.aedt)** used for simulation.  
+
+---
+
+### `report/`
+Includes the complete **M.Tech term project report (PDF)** detailing the theoretical background, analytical design, simulation methodology, and results.
+
+---
+
+### `README.md`
+Provides a high-level technical overview of the project, design motivation, methodology, key results, and guidance for reproducing the simulations.
+
+---
+
+## Reproducibility
+The HFSS project file contains the complete antenna geometry, material definitions, boundary conditions, and solution setup.  
+Users may regenerate simulation results by opening the `.aedt` file in ANSYS HFSS and re-running the analysis.
 
 ---
 
@@ -129,10 +158,11 @@ A detailed list is available in the project report.
 
 ## Author
 **Avinash Tanti**  
-M.Tech – Communication Engineering and Networks  
+M.Tech – Communication Engineering and Networks- NITK
 
 ---
 
 ## License
 This project is shared for academic and research purposes.  
 Refer to the LICENSE file for usage and redistribution terms.
+
